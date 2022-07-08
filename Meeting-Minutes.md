@@ -11,4 +11,11 @@
   3. Sidonia was assigned billingDetail and deliveryDetail classes
   4. Brenden was assigned invoice and cart classes
 
+## Goals Before Next Meeting
+- Finish implementing domain classes
+
+## Future Goals
+- Vision Document
+- Scrum Board
+
 

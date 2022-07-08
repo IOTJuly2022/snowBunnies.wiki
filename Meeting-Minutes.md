@@ -10,7 +10,7 @@
   2. Faycal was assigned paymentDetail and product classes
   3. Sidonia was assigned billingDetail and deliveryDetail classes
   4. Brenden was assigned invoice and cart classes
--Recording is in the meeting chatlog
+- Recording is in the meeting chatlog
 
 ## Goals Before Next Meeting
 - Finish implementing domain classes

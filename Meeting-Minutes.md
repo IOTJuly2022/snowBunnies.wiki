@@ -19,6 +19,24 @@
 - Vision Document
 - Scrum Board
 
+# 7-15-2022 Meeting Minutes (Attended by Everyone)
+## Objectives Completed
+- Went through derby embedded database setup
+- Found out that Tate and Faycal STS is not recognizing spring project
+- Recording is in the meeting chatlog
+- Most domain classes are in GitHub
+- Merged Brenden's and Faycal's branches into main without problems
+- Sidonia needs to carry pick her implementation for domain classes
+
+## Goals Before Next Meeting
+- Derby initialization at startup
+- Transition models to JPA
+
+## Future Goals
+- Vision Document
+- Scrum Board/Backlong
+- ER diagram
+
 # Next meeting goes here
 
 

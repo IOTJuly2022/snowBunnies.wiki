@@ -37,6 +37,24 @@
 - Scrum Board/Backlong
 - ER diagram
 
+# 7-18-2022 Meeting Minutes (Attended by Everyone)
+## Objectives Completed
+- Went through changes made to the src files
+- Went through how to build with maven
+- Fixed maven issues for Tate
+- Fixed root folder project issues for Sidonia and Tate
+- New policy is that Brenden will merge files into main
+- Set up scrum board inside GitHub Projects
+
+## Goals Before Next Meeting
+- SQL initialization at startup
+- Transition models to JPA
+
+## Future Goals
+- Vision Document
+- Backlong
+- ER diagram
+
 # Next meeting goes here
 
 

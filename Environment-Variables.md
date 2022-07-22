@@ -8,4 +8,6 @@
 
 5. Do the same for "DB_PASS" and "DB_URL"
 
+6. For localhost url, most common will be "jdbc:mysql://localhost:3306/snow_bunnies"
+
 Now your secret is safe and secure!

@@ -6,6 +6,6 @@
 
 4. Click "Add", then put "DB_USER" as name and with value "<Your username goes here>"
 
-5. Do the same for "DB_PASS"
+5. Do the same for "DB_PASS" and "DB_URL"
 
 Now your secret is safe and secure!

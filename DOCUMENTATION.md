@@ -1,2 +1,2 @@
 # ER Diagram
-[QuickDBD](https://github.com/IOTJuly2022/snowBunnies/blob/main/documents/ER-DIAGRAM.pdf)
+![ER Diagram](https://github.com/IOTJuly2022/snowBunnies/blob/main/documents/ER-IMAGE.png)

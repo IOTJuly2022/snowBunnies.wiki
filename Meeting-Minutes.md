@@ -52,7 +52,26 @@
 
 ## Future Goals
 - Vision Document
-- Backlong
+- Backlog
+- ER diagram
+
+# 7-22-2022 Meeting Minutes (Attended by Everyone)
+## Objectives Completed
+- Went through SQL server set up
+- Went through the new scrum board
+- Decided to record the presentation
+- Work was assigned
+  - Tate was assigned the intro and database slides
+  - Brenden was assigned the testing slides
+  - Faycal was assigned the domain classes and technical slides
+  - Sidonia was assigned process management slides
+
+## Goals Before Next Meeting
+- Work on slide deck
+- Finish tasks on the board
+
+## Future Goals
+- Vision Document
 - ER diagram
 
 # Next meeting goes here
